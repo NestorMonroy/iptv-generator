@@ -1,5 +1,5 @@
-2026-12-16 05:37:33,697 - debug - URL Streams https://www.youtube.com/@VorterixOficial/live: {}
-2026-12-16 05:37:34,402 - debug - URL Streams https://www.youtube.com/@americaenvivo/live: {}
-2026-12-16 05:37:34,812 - debug - URL Streams https://www.youtube.com/@LofiGirl/live: {}
-2026-12-16 05:37:34,955 - debug - URL Streams https://www.twitch.tv/xt_t419r: {}
-2026-12-16 05:38:05,210 - error - URL Error https://live-edge01.telecentro.net.ar/live/smil:tlx.smil/playlist.m3u8: HTTPSConnectionPool(host='live-edge01.telecentro.net.ar', port=443): Max retries exceeded with url: /live/smil:tlx.smil/playlist.m3u8 (Caused by ConnectTimeoutError(<HTTPSConnection(host='live-edge01.telecentro.net.ar', port=443) at 0x7f45f1db5f90>, 'Connection to live-edge01.telecentro.net.ar timed out. (connect timeout=15)'))
+2026-12-16 16:45:49,434 - error - URL Error https://www.youtube.com/@VorterixOficial/live: Unable to open URL: https://www.youtube.com/youtubei/v1/player (403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8)
+2026-12-16 16:45:56,503 - error - URL Error https://www.youtube.com/@americaenvivo/live: Unable to open URL: https://www.youtube.com/youtubei/v1/player (403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8)
+2026-12-16 16:46:05,753 - error - URL Error https://www.youtube.com/@LofiGirl/live: Unable to open URL: https://www.youtube.com/youtubei/v1/player (403 Client Error: Forbidden for url: https://www.youtube.com/youtubei/v1/player?key=AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8)
+2026-12-16 16:46:05,898 - debug - URL Streams https://www.twitch.tv/xt_t419r: {}
+2026-12-16 16:46:36,283 - error - URL Error https://live-edge01.telecentro.net.ar/live/smil:tlx.smil/playlist.m3u8: HTTPSConnectionPool(host='live-edge01.telecentro.net.ar', port=443): Max retries exceeded with url: /live/smil:tlx.smil/playlist.m3u8 (Caused by ConnectTimeoutError(<HTTPSConnection(host='live-edge01.telecentro.net.ar', port=443) at 0x72164118ad50>, 'Connection to live-edge01.telecentro.net.ar timed out. (connect timeout=15)'))
